@@ -22,7 +22,7 @@ I like the part of AI work that happens after the demo: checking that a model fi
 🥇 1st in the "A World Away: Hunting for Exoplanets with AI" challenge, 4th overall: [NASA Space Apps Challenge 2025 Istanbul](https://www.spaceappschallenge.org/2025/find-a-team/svoria/)
 
 > [!NOTE]
-> Much of my work happens in private repositories, so the public repos below show only part of it. <!-- AUTO:CONTRIB:START -->In 2026 so far: **2,823** contributions, **93%** of them in private repositories.<!-- AUTO:CONTRIB:END -->
+> Much of my work happens in private repositories, so the public repos below show only part of it. <!-- AUTO:CONTRIB:START -->In 2026 so far: **2,826** contributions, **93%** of them in private repositories.<!-- AUTO:CONTRIB:END -->
 
 ## Featured projects
 
@@ -174,7 +174,7 @@ flowchart LR
 
 | Year | Contributions |
 | :-- | --: |
-| 2026 (to 4 Dec) | 2,823 |
+| 2026 (to 4 Dec) | 2,826 |
 | 2025 | 773 |
 | 2024 | 345 |
 
