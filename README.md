@@ -174,7 +174,7 @@ flowchart LR
 
 | Year | Contributions |
 | :-- | --: |
-| 2026 (to 10 Dec) | 2,918 |
+| 2026 (to 11 Dec) | 2,918 |
 | 2025 | 773 |
 | 2024 | 345 |
 
