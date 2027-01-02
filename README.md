@@ -174,7 +174,7 @@ flowchart LR
 
 | Year | Contributions |
 | :-- | --: |
-| 2027 (to 1 Jan) | 0 |
+| 2027 (to 2 Jan) | 16 |
 | 2026 | 4,160 |
 | 2025 | 834 |
 | 2024 | 443 |
@@ -196,7 +196,7 @@ flowchart LR
 
 </details>
 
-<p align="center"><!-- AUTO:COMMITTERS:START --><a href="https://committers.top/turkey_private"><img height="20" alt="committers.top: #123 in Türkiye (public and private contributions)" src="https://raw.githubusercontent.com/Tugaytalha/Tugaytalha/main/assets/generated/committers-turkey.svg"></a><!-- AUTO:COMMITTERS:END --> <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Tugaytalha&label=Profile%20views&color=7c3aed&style=flat"></p>
+<p align="center"><!-- AUTO:COMMITTERS:START --><!-- AUTO:COMMITTERS:END --> <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Tugaytalha&label=Profile%20views&color=7c3aed&style=flat"></p>
 
 ## Today's date, solved
 
@@ -221,4 +221,4 @@ Happy to talk about self-hosted LLM serving, Turkish-language RAG and voice agen
   <a href="https://medium.com/@mukoicen">Writing</a>
 </p>
 
-<p align="center"><sub>The banner, icons, calendar, stats and puzzle are files in this repo, refreshed by <a href="https://github.com/Tugaytalha/Tugaytalha/blob/main/.github/workflows/daily.yml">the daily workflow</a>. Last refresh: <!-- AUTO:UPDATED:START -->1 Jan 2027<!-- AUTO:UPDATED:END -->.</sub></p>
+<p align="center"><sub>The banner, icons, calendar, stats and puzzle are files in this repo, refreshed by <a href="https://github.com/Tugaytalha/Tugaytalha/blob/main/.github/workflows/daily.yml">the daily workflow</a>. Last refresh: <!-- AUTO:UPDATED:START -->2 Jan 2027<!-- AUTO:UPDATED:END -->.</sub></p>
